@@ -1,0 +1,2 @@
+Hola, esta es una nota de prueba para Git.
+HOLA GIT!!
